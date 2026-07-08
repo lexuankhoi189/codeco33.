@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CODECO 33 - Mang trong mình sứ mệnh của Người Khai Mở, kiến tạo những công trình giao thông và hạ tầng biểu tượng.">
+    <title>Trang chủ ︱CODECO 33</title>
+    <!-- Google Fonts: Be Vietnam Pro and Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen (Sun Group style pulse) -->
+    <div id="loading" class="loading">
+        <div class="logo">
+            <h1 class="logo-text text-white">CODECO<span class="text-primary">33</span></h1>
+        </div>
+        <svg class="circle" viewBox="0 0 170 170">
+            <circle class="fill" r="80" cx="85" cy="85"></circle>
+            <circle class="progress" r="80" cx="85" cy="85"></circle>
+        </svg>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">CODECO</span><span class="text-primary">33</span>
+            </a>
+            <div class="header-right">
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Trang chủ</a></li>
+                        <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                        <li><a href="#services" class="nav-link">Lĩnh vực hoạt động</a></li>
+                        <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+                    </ul>
+                </nav>
+                <div class="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="lang-selector">
+                    <span>VI</span> <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="menu-icon mobile-only">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="banner">
+        <div class="banner-slider">
+            <div class="slide active">
+                <img src="assets/hero-bg-sungroup.png" alt="CODECO 33 - Khai mở">
+            </div>
+            <div class="slide">
+                <img src="assets/service-giam-sat.png" alt="CODECO 33 - Hạ tầng">
+            </div>
+            <div class="slide">
+                <img src="assets/service-thiet-ke.png" alt="CODECO 33 - Tương lai">
+            </div>
+        </div>
+        <div class="banner-overlay"></div>
+        <div class="banner-content">
+            <div class="container">
+                <p class="sub-title reveal-fade">CODECO 33</p>
+                <h2 class="title reveal-up">Sứ mệnh của<br><span class="text-primary">Người Khai Mở</span></h2>
+            </div>
+        </div>
+
+        <!-- Slider Progress Indicator -->
+        <div class="slider-progress">
+            <svg width="80" height="80" viewBox="0 0 80 80">
+                <circle class="progress-bg" cx="40" cy="40" r="38"></circle>
+                <circle class="progress-bar animate" cx="40" cy="40" r="38"></circle>
+            </svg>
+            <div class="progress-text">
+                <span id="current-slide">1</span>
+                <span class="divider-total">/ <span id="total-slides">3</span></span>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <a href="#about" class="scroll-down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>CUỘN XUỐNG</p>
+        </a>
+    </section>
+
+    <!-- About Section (Sun Group style watermark numbers) -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal-up">
+                    <h2 class="seg-title">Về <span class="text-primary">Chúng Tôi</span></h2>
+                    <p class="description mt-4">
+                        Tự hào mang trong mình khát vọng vươn tầm, CODECO 33 không ngừng tiên phong trong việc cung cấp các dịch vụ <strong>Tư vấn Thiết kế, Thẩm tra và Giám sát thi công</strong> các công trình giao thông và hạ tầng kỹ thuật trọng điểm.
+                    </p>
+                    <p class="description">
+                        Chúng tôi kiến tạo những dấu ấn vượt thời gian, biến những vùng đất giàu tiềm năng thành những trung tâm phát triển phồn vinh. Mỗi công trình là một kiệt tác, kết tinh từ chất lượng, uy tín và sự tận tâm tuyệt đối.
+                    </p>
+                    <a href="#services" class="btn btn-outline mt-4"><span>Khám phá thêm</span> <i class="fa-solid fa-arrow-right"></i></a>
+                    
+                </div>
+                <div class="about-album reveal-up delay-2">
+                    <div class="slider-wrapper" style="position: relative; width: 100%; max-width: 450px;">
+                        <button id="aboutPrev" class="slider-nav-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <div class="about-slider-album" id="aboutSlider">
+                            <div class="slider-track" id="aboutTrack">
+                                <img src="assets/hero-bg-sungroup.png" alt="Dự án 1">
+                                <img src="assets/hero-bg.png" alt="Dự án 2">
+                                <img src="assets/service-giam-sat.png" alt="Dự án 3">
+                                <img src="assets/service-thiet-ke.png" alt="Dự án 4">
+                                <img src="assets/service-khao-sat.png" alt="Dự án 5">
+                            </div>
+                        </div>
+                        <button id="aboutNext" class="slider-nav-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <p class="number-label" style="text-align: center; margin-top: 20px; font-size: 22px;">Năm Kiến Tạo Dấu Ấn</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Music Player Full Bleed -->
+        <div class="music-player-fullwidth reveal-up delay-1">
+            <div class="container">
+                <div class="music-header">
+                    <div class="play-btn" id="musicToggle">
+                        <i class="fa-solid fa-play" id="playIcon"></i>
+                    </div>
+                    <div class="music-info">
+                        <span class="music-title">CODECO 33 - Ba Ba Vươn Xa</span>
+                        <div class="progress-wrapper">
+                            <div class="progress-container" id="progressContainer">
+                                <div class="progress-bar" id="progressBar"></div>
+                            </div>
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <canvas id="waveCanvas" class="wave-canvas"></canvas>
+            <audio id="bgMusic" loop>
+                <source src="assets/Ba Ba Vươn Xa (1).mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="seg-title text-center reveal-up mb-5">Lĩnh vực <span class="text-primary">Hoạt động</span></h2>
+        </div>
+            
+        <div class="services-grid px-3 px-md-4">
+                <!-- Service 1 -->
+                <div class="project-item reveal-up">
+                    <div class="img-hover">
+                        <img src="assets/service-giam-sat.png" alt="Giám sát thi công">
+                        <div class="overlay-grad"></div>
+                    </div>
+                    <div class="txt">
+                        <div class="cate"><span>01. DỊCH VỤ</span></div>
+                        <h3>Giám sát Thi công</h3>
+                        <div class="hide-content">
+                            <p class="location">Đảm bảo chất lượng vật liệu, an toàn và tiến độ khắt khe cho các dự án giao thông quy mô lớn.</p>
+                            <a href="#" class="view-detail">Xem chi tiết <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="project-item reveal-up delay-1">
+                    <div class="img-hover">
+                        <img src="assets/service-khao-sat.png" alt="Khảo sát Xây dựng">
+                        <div class="overlay-grad"></div>
+                    </div>
+                    <div class="txt">
+                        <div class="cate"><span>02. DỊCH VỤ</span></div>
+                        <h3>Khảo sát Xây dựng</h3>
+                        <div class="hide-content">
+                            <p class="location">Ứng dụng công nghệ trắc địa, địa chất hiện đại để tạo nền tảng chính xác tuyệt đối.</p>
+                            <a href="#" class="view-detail">Xem chi tiết <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="project-item reveal-up delay-2">
+                    <div class="img-hover">
+                        <img src="assets/service-thiet-ke.png" alt="Tư vấn Thiết kế">
+                        <div class="overlay-grad"></div>
+                    </div>
+                    <div class="txt">
+                        <div class="cate"><span>03. DỊCH VỤ</span></div>
+                        <h3>Tư vấn Thiết kế</h3>
+                        <div class="hide-content">
+                            <p class="location">Giải pháp thiết kế sáng tạo, cân bằng giữa thẩm mỹ, công năng và tính bền vững.</p>
+                            <a href="#" class="view-detail">Xem chi tiết <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- End services-grid -->
+    </section>
+
+    <!-- Highlight Numbers -->
+    <section class="section highlight-banner">
+        <div class="banner-img">
+            <img src="assets/hero-bg-sungroup.png" alt="Banner">
+        </div>
+        <div class="banner-overlay-dark"></div>
+        <div class="container relative z-10 text-center">
+            <div class="stats-grid">
+                <div class="stat-item reveal-up">
+                    <div class="stat-number">50<span>+</span></div>
+                    <p class="stat-label">Siêu Dự Án</p>
+                </div>
+                <div class="stat-item reveal-up delay-1">
+                    <div class="stat-number">100<span>%</span></div>
+                    <p class="stat-label">Cam Kết Chất Lượng</p>
+                </div>
+                <div class="stat-item reveal-up delay-2">
+                    <div class="stat-number">33</div>
+                    <p class="stat-label">Uy Tín Vượt Thời Gian</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footprint Section -->
+    <section id="footprint" class="section footprint light-bg" style="padding: 100px 0 150px; position: relative; overflow: hidden; background: #fbfbfb; min-height: 1100px;">
+        <!-- Full-bleed map background -->
+        <div class="map-container" style="position: absolute; top: 42%; left: 65%; width: 90%; min-width: 1000px; transform: translate(-65%, -50%); z-index: 1;">
+            <img src="assets/vietnam-map-sungroup.png" alt="Bản đồ Việt Nam" style="width: 100%; height: auto; display: block; opacity: 0.85;">
+            
+            <!-- SVG Lines (Animated Paths) radiating from Hanoi -->
+            <svg class="map-lines" id="mapLinesContainer" viewBox="0 0 1000 1000" preserveAspectRatio="none" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2;">
+                <defs>
+                    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#FFD700" />
+                        <stop offset="100%" stop-color="#FF8C00" />
+                    </linearGradient>
+                </defs>
+                <!-- Paths will be injected dynamically -->
+            </svg>
+
+            <!-- Glowing Pins 3D (Clickable) -->
+            <div id="mapPinsContainer">
+                <!-- Pins will be injected dynamically -->
+            </div>
+            
+            <!-- Admin Toolbar -->
+            <div id="adminToolbar" style="display: none; position: fixed; top: 0; left: 0; right: 0; background: #2c3e50; color: white; padding: 10px 20px; z-index: 9999; box-shadow: 0 4px 6px rgba(0,0,0,0.1); justify-content: space-between; align-items: center;">
+                <div style="font-size: 14px;">
+                    <i class="fa-solid fa-wrench"></i> <strong>Chế độ Admin</strong>: <span style="color: #f1c40f;">Kéo thả</span> để di chuyển. <span style="color: #f1c40f;">Click</span> vào ghim để sửa/xóa. Sau đó nhớ <span style="color: #3498db;">Lưu File</span>.
+                </div>
+                <div>
+                    <button id="adminAddBtn" class="btn btn-sm" style="background: #27ae60; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 13px;"><i class="fa-solid fa-plus"></i> Thêm Tỉnh Mới</button>
+                    <button id="adminSaveBtn" class="btn btn-sm" style="background: #3498db; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 13px; margin-left: 10px;"><i class="fa-solid fa-floppy-disk"></i> Lưu File</button>
+                    <button id="adminCloseBtn" class="btn btn-sm" style="background: #c0392b; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 13px; margin-left: 10px;"><i class="fa-solid fa-xmark"></i> Tắt</button>
+                </div>
+            </div>
+            
+            <!-- Islands -->
+            <div class="island-label" style="top: 47%; left: 89%;">QĐ. Hoàng Sa</div>
+            <div class="island-label" style="top: 76%; left: 91%;">QĐ. Trường Sa</div>
+        </div>
+
+        <!-- Text overlay safely wrapped in a relative container to avoid blocking map clicks -->
+        <div style="position: relative; z-index: 10; margin-left: 8%; pointer-events: none; padding: 0 15px;">
+            <!-- Strict max-width on the content itself -->
+            <div class="footprint-content reveal-up" style="width: 100%; max-width: 500px; pointer-events: auto;">
+                <h2 class="title text-uppercase text-dark mb-4" style="font-size: 44px; font-weight: 800;">DẤU ẤN</h2>
+                
+                <div class="dynamic-content-wrapper" style="min-height: 140px;">
+                    <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                        <div style="width: 40px; height: 2px; background: var(--color-1); margin-right: 15px;"></div>
+                        <h3 id="dyn-title" class="text-uppercase m-0" style="color: var(--color-1); font-size: 24px; font-weight: 700; font-family: var(--font-title);">HÀ NỘI</h3>
+                    </div>
+                    <p class="description text-dark" id="dyn-desc" style="font-size: 15px; color: #444 !important; margin-bottom: 20px; line-height: 1.6;">
+                        Tư vấn giám sát thi công nút giao thông trọng điểm tại Thủ đô.
+                    </p>
+                    <a href="#" style="color: var(--color-1); font-weight: 600; font-size: 13px; text-decoration: none; display: inline-block;">Xem thêm <i class="fa-solid fa-angles-right" style="font-size: 11px; margin-left: 5px;"></i></a>
+                </div>
+                
+                <div class="footprint-banner mt-4">
+                    <img id="dyn-img" src="assets/service-giam-sat.png" alt="Banner Dấu ấn" class="img-fluid shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-left">
+                    <div class="logo">
+                        CODECO<span class="text-primary">33</span>
+                    </div>
+                    <p class="footer-desc mt-4">
+                        CÔNG TY CỔ PHẦN TƯ VẤN PHÁT TRIỂN CÔNG TRÌNH 33<br>
+                        Người dẫn đường tin cậy cho những công trình hạ tầng vĩ đại.
+                    </p>
+                    <div class="follow mt-4">
+                        <span>Kết nối với chúng tôi</span>
+                        <ul>
+                            <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-right">
+                    <div class="footer-links">
+                        <h4>Liên hệ</h4>
+                        <ul>
+                            <li><i class="fa-solid fa-map-location-dot"></i> Số 57/L1 Khu đô thị Louis City Đại Mỗ, P. Đại Mỗ, Nam Từ Liêm, HN</li>
+                            <li><i class="fa-solid fa-user-tie"></i> Ông Đinh Viết Hải (Giám đốc)</li>
+                            <li><i class="fa-solid fa-envelope"></i> contact@codeco33.vn</li>
+                            <li><i class="fa-solid fa-phone"></i> 0123.456.789</li>
+                        </ul>
+                    </div>
+                    <div class="footer-form">
+                        <h4>Nhận thông tin dự án</h4>
+                        <div class="form">
+                            <input type="email" placeholder="Email của bạn">
+                            <button type="submit" class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 CODECO 33. All Rights Reserved. 
+            <a href="#" id="footerAdminBtn" style="color: #666; text-decoration: none; margin-left: 10px; font-size: 12px;"><i class="fa-solid fa-lock"></i> Admin</a>
+        </div>
+    </footer>
+
+    <!-- Admin Modal -->
+    <div id="adminModal" class="modal-overlay" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center;">
+        <div class="modal-content" style="background: #fff; padding: 30px; border-radius: 8px; width: 90%; max-width: 500px;">
+            <h3 style="margin-top: 0;">Chỉnh sửa Dự án</h3>
+            <input type="hidden" id="editPinId">
+            <div style="margin-bottom: 15px;">
+                <label>Tên hiển thị (Pin Label)</label>
+                <input type="text" id="editLabel" style="width: 100%; padding: 8px; margin-top: 5px;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <label>Tiêu đề (Bên trái)</label>
+                <input type="text" id="editTitle" style="width: 100%; padding: 8px; margin-top: 5px;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <label>Mô tả</label>
+                <textarea id="editDesc" rows="3" style="width: 100%; padding: 8px; margin-top: 5px;"></textarea>
+            </div>
+            <div style="margin-bottom: 15px;">
+                <label>File ảnh (ví dụ: assets/service-giam-sat.png)</label>
+                <input type="text" id="editImg" style="width: 100%; padding: 8px; margin-top: 5px;">
+            </div>
+            <div style="margin-bottom: 15px; display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                    <label>Tọa độ Trái (left %)</label>
+                    <input type="number" step="0.1" id="editLeft" style="width: 100%; padding: 8px; margin-top: 5px;">
+                </div>
+                <div style="flex: 1;">
+                    <label>Tọa độ Trên (top %)</label>
+                    <input type="number" step="0.1" id="editTop" style="width: 100%; padding: 8px; margin-top: 5px;">
+                </div>
+            </div>
+            <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                <button id="btnDeletePin" class="btn" style="background: #e74c3c; color: white;">Xóa</button>
+                <button id="btnCancelEdit" class="btn btn-outline">Hủy</button>
+                <button id="btnSavePin" class="btn btn-primary">Lưu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Export Admin Modal -->
+    <div id="exportModal" class="modal-overlay" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center;">
+        <div class="modal-content" style="background: #fff; padding: 30px; border-radius: 8px; width: 90%; max-width: 600px; text-align: center;">
+            <h3 style="margin-top: 0; color: #2ecc71;"><i class="fa-solid fa-check-circle"></i> Đã tạo cấu hình mới!</h3>
+            <p>Trình duyệt đã tự động tải xuống file <strong>data.js</strong> mới.</p>
+            <p>Vui lòng copy file vừa tải và ghi đè vào thư mục gốc của trang web.</p>
+            <button onclick="document.getElementById('exportModal').style.display = 'none'" class="btn btn-primary mt-3">Đã hiểu</button>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
